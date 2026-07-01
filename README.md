@@ -207,7 +207,7 @@ link: https://www.kaggle.com/api/v1/datasets/download/atulyakumar98/pothole-dete
 
 O funcionamento completo da aplicação pode ser visualizado no vídeo disponível em:
 
-LINK_DO_VIDEO
+[https://youtu.be/KLySaDupvL8?si=2jfpiTCENvlcysXC]
 
 ---
 
